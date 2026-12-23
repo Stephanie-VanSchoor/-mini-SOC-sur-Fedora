@@ -1,6 +1,5 @@
 # Fedora Monitor
-
-**Outil de diagnostic et de supervision système pour Fedora Linux, développé en Python.**
+Outil de diagnostic et de supervision système pour Fedora Linux, développé en Python.
 
 ## Présentation
 
@@ -10,10 +9,10 @@ Il collecte les données système et réseau, surveille plusieurs services syste
 
 ## Fonctionnalités
 
-- **Diagnostic système** : nom de machine, noyau, architecture, uptime, mémoire RAM et espace disque.
-- **Diagnostic réseau** : interfaces réseau, adresses IPv4/IPv6 et passerelle par défaut.
-- **Surveillance des services** : vérification de l'état de NetworkManager, firewalld et sshd.
-- **Rapports JSON** : sauvegarde horodatée des diagnostics dans un répertoire `logs/`.
+- Diagnostic système: nom de machine, noyau, architecture, uptime, mémoire RAM et espace disque.
+- Diagnostic réseau: interfaces réseau, adresses IPv4/IPv6 et passerelle par défaut.
+- Surveillance des services: vérification de l'état de NetworkManager, firewalld et sshd.
+- Rapports JSON: sauvegarde horodatée des diagnostics dans un répertoire `logs/`.
 
 ## Technologies utilisées
 
@@ -67,6 +66,5 @@ Version 0.1 — Première version fonctionnelle.
 
 Projet personnel en cours de développement.
 Auteur Vanschoor Stephanie
-**Version 0.1 — Première version fonctionnelle.**
+Version 0.1 — Première version fonctionnelle.
 
-Projet personnel en cours de développement.
